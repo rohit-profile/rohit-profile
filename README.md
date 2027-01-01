@@ -23,15 +23,21 @@
 
 <img align="right" src="assets/decorations/profile-orbit.svg" width="24%" alt="">
 
-Hi, I'm **Rohit Kumar**, an aspiring Data Scientist and Machine Learning enthusiast. I enjoy the whole data lifecycle: collecting and cleaning data, exploring patterns, building predictive models, evaluating them and explaining what they mean.
+<h1 align="center">Hi 👋, I'm Rohit Kumar</h1>
 
-| Area | Focus |
-|---|---|
-| **Data Science interests** | Exploratory analysis, statistical thinking, visual storytelling |
-| **ML interests** | Supervised and unsupervised learning, computer vision, model evaluation |
-| **Technical focus** | Python, SQL, feature engineering, validation |
-| **Learning now** | Deep learning practice, deployment and MLOps foundations |
-| **Goal** | Grow as a Data Scientist through end-to-end, well-documented projects |
+<h3 align="center">Aspiring Data Scientist | Machine Learning Enthusiast | Python Developer</h3>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Turning+Data+into+Insights;Learning+Deep+Learning+%26+MLOps" />
+</p>
+
+<p align="center">
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Rohit_Kumar-181717?style=for-the-badge&logo=github" />
+</a>
+<img src="https://img.shields.io/badge/Focus-Data%20Science-00D9FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Learning-Machine%20Learning-orange?style=for-the-badge" />
+</p>
 
 <br clear="right">
 
@@ -403,5 +409,6 @@ Explain predictions and check failure cases. Use a validation curve to spot over
 </div>
 
 <img src="assets/banners/footer.svg" width="100%" alt="Curious about data, honest about results. Thanks for visiting.">
-#   r o h i t - p r o f i l e  
- 
+#� �r�o�h�i�t�-�p�r�o�f�i�l�e�
+�
+�
