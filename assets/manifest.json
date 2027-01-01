@@ -1,0 +1,449 @@
+{
+ "count": 111,
+ "assets": [
+  {
+   "path": "assets/animations/typing-intro.svg",
+   "bytes": 3079
+  },
+  {
+   "path": "assets/backgrounds/abstract-tech.svg",
+   "bytes": 4774
+  },
+  {
+   "path": "assets/backgrounds/aurora-gradient.svg",
+   "bytes": 1990
+  },
+  {
+   "path": "assets/backgrounds/circuit-board.svg",
+   "bytes": 10868
+  },
+  {
+   "path": "assets/backgrounds/constellation.svg",
+   "bytes": 34229
+  },
+  {
+   "path": "assets/backgrounds/data-streams.svg",
+   "bytes": 4185
+  },
+  {
+   "path": "assets/backgrounds/holographic-grid.svg",
+   "bytes": 4328
+  },
+  {
+   "path": "assets/backgrounds/ml-scatter.svg",
+   "bytes": 5675
+  },
+  {
+   "path": "assets/backgrounds/neural-network.svg",
+   "bytes": 45811
+  },
+  {
+   "path": "assets/backgrounds/purple-particles.svg",
+   "bytes": 59617
+  },
+  {
+   "path": "assets/backgrounds/wave-dots.svg",
+   "bytes": 29585
+  },
+  {
+   "path": "assets/banners/footer.svg",
+   "bytes": 43302
+  },
+  {
+   "path": "assets/banners/hero-banner.svg",
+   "bytes": 76656
+  },
+  {
+   "path": "assets/banners/welcome-banner.svg",
+   "bytes": 23583
+  },
+  {
+   "path": "assets/decorations/dashboard-illustration.svg",
+   "bytes": 10512
+  },
+  {
+   "path": "assets/decorations/header-about.svg",
+   "bytes": 11002
+  },
+  {
+   "path": "assets/decorations/header-analytics.svg",
+   "bytes": 11802
+  },
+  {
+   "path": "assets/decorations/header-concepts.svg",
+   "bytes": 13363
+  },
+  {
+   "path": "assets/decorations/header-connect.svg",
+   "bytes": 12466
+  },
+  {
+   "path": "assets/decorations/header-learning.svg",
+   "bytes": 12626
+  },
+  {
+   "path": "assets/decorations/header-motion.svg",
+   "bytes": 12588
+  },
+  {
+   "path": "assets/decorations/header-projects.svg",
+   "bytes": 13546
+  },
+  {
+   "path": "assets/decorations/header-specializations.svg",
+   "bytes": 12475
+  },
+  {
+   "path": "assets/decorations/header-tech-stack.svg",
+   "bytes": 14102
+  },
+  {
+   "path": "assets/decorations/header-workflow.svg",
+   "bytes": 12308
+  },
+  {
+   "path": "assets/decorations/insight-quote.svg",
+   "bytes": 20404
+  },
+  {
+   "path": "assets/decorations/nav-analytics.svg",
+   "bytes": 1791
+  },
+  {
+   "path": "assets/decorations/nav-connect.svg",
+   "bytes": 1772
+  },
+  {
+   "path": "assets/decorations/nav-github.svg",
+   "bytes": 1770
+  },
+  {
+   "path": "assets/decorations/nav-projects.svg",
+   "bytes": 1774
+  },
+  {
+   "path": "assets/decorations/nav-skills.svg",
+   "bytes": 1770
+  },
+  {
+   "path": "assets/decorations/nav-workflow.svg",
+   "bytes": 1774
+  },
+  {
+   "path": "assets/decorations/network-pattern.svg",
+   "bytes": 22773
+  },
+  {
+   "path": "assets/decorations/profile-orbit.svg",
+   "bytes": 2322
+  },
+  {
+   "path": "assets/decorations/terminal.svg",
+   "bytes": 2580
+  },
+  {
+   "path": "assets/dividers/dot-divider.svg",
+   "bytes": 7903
+  },
+  {
+   "path": "assets/dividers/gradient-separator.svg",
+   "bytes": 1429
+  },
+  {
+   "path": "assets/dividers/neon-divider.svg",
+   "bytes": 1570
+  },
+  {
+   "path": "assets/dividers/node-divider.svg",
+   "bytes": 2795
+  },
+  {
+   "path": "assets/dividers/pulse-divider.svg",
+   "bytes": 1586
+  },
+  {
+   "path": "assets/gifs/ai-brain.gif",
+   "bytes": 419627
+  },
+  {
+   "path": "assets/gifs/code-stream.gif",
+   "bytes": 571505
+  },
+  {
+   "path": "assets/gifs/cyber-rings.gif",
+   "bytes": 463057
+  },
+  {
+   "path": "assets/gifs/data-analytics.gif",
+   "bytes": 382205
+  },
+  {
+   "path": "assets/gifs/data-processing.gif",
+   "bytes": 343203
+  },
+  {
+   "path": "assets/gifs/decision-boundary.gif",
+   "bytes": 213096
+  },
+  {
+   "path": "assets/gifs/digital-particles.gif",
+   "bytes": 754645
+  },
+  {
+   "path": "assets/gifs/gradient-descent.gif",
+   "bytes": 84517
+  },
+  {
+   "path": "assets/gifs/kmeans-clustering.gif",
+   "bytes": 60387
+  },
+  {
+   "path": "assets/gifs/neural-network.gif",
+   "bytes": 322802
+  },
+  {
+   "path": "assets/gifs/python-developer.gif",
+   "bytes": 51370
+  },
+  {
+   "path": "assets/gifs/tech-orbit.gif",
+   "bytes": 320250
+  },
+  {
+   "path": "assets/icons/docker.svg",
+   "bytes": 2209
+  },
+  {
+   "path": "assets/icons/git.svg",
+   "bytes": 2341
+  },
+  {
+   "path": "assets/icons/github.svg",
+   "bytes": 2740
+  },
+  {
+   "path": "assets/icons/jupyter.svg",
+   "bytes": 2818
+  },
+  {
+   "path": "assets/icons/keras.svg",
+   "bytes": 2173
+  },
+  {
+   "path": "assets/icons/matplotlib.svg",
+   "bytes": 25523
+  },
+  {
+   "path": "assets/icons/mongodb.svg",
+   "bytes": 2454
+  },
+  {
+   "path": "assets/icons/mysql.svg",
+   "bytes": 5550
+  },
+  {
+   "path": "assets/icons/numpy.svg",
+   "bytes": 2692
+  },
+  {
+   "path": "assets/icons/opencv.svg",
+   "bytes": 3228
+  },
+  {
+   "path": "assets/icons/pandas.svg",
+   "bytes": 2257
+  },
+  {
+   "path": "assets/icons/plotly.svg",
+   "bytes": 3355
+  },
+  {
+   "path": "assets/icons/postgresql.svg",
+   "bytes": 7135
+  },
+  {
+   "path": "assets/icons/python.svg",
+   "bytes": 2904
+  },
+  {
+   "path": "assets/icons/pytorch.svg",
+   "bytes": 2378
+  },
+  {
+   "path": "assets/icons/scikitlearn.svg",
+   "bytes": 6864
+  },
+  {
+   "path": "assets/icons/seaborn.svg",
+   "bytes": 11868
+  },
+  {
+   "path": "assets/icons/sql.svg",
+   "bytes": 2134
+  },
+  {
+   "path": "assets/icons/tensorflow.svg",
+   "bytes": 2207
+  },
+  {
+   "path": "assets/illustrations/diagram-cross-validation.svg",
+   "bytes": 17788
+  },
+  {
+   "path": "assets/illustrations/diagram-deep-learning.svg",
+   "bytes": 19593
+  },
+  {
+   "path": "assets/illustrations/diagram-feature-selection.svg",
+   "bytes": 11685
+  },
+  {
+   "path": "assets/illustrations/diagram-hyperparameter-tuning.svg",
+   "bytes": 17144
+  },
+  {
+   "path": "assets/illustrations/diagram-hypothesis-testing.svg",
+   "bytes": 15041
+  },
+  {
+   "path": "assets/illustrations/diagram-interpretability.svg",
+   "bytes": 11476
+  },
+  {
+   "path": "assets/illustrations/diagram-missing-outliers.svg",
+   "bytes": 12804
+  },
+  {
+   "path": "assets/illustrations/diagram-model-deployment.svg",
+   "bytes": 13803
+  },
+  {
+   "path": "assets/illustrations/diagram-preprocessing.svg",
+   "bytes": 13402
+  },
+  {
+   "path": "assets/illustrations/diagram-problem-types.svg",
+   "bytes": 17181
+  },
+  {
+   "path": "assets/illustrations/diagram-workflow.svg",
+   "bytes": 14737
+  },
+  {
+   "path": "assets/illustrations/spec-computer-vision.svg",
+   "bytes": 2520
+  },
+  {
+   "path": "assets/illustrations/spec-deep-learning.svg",
+   "bytes": 10547
+  },
+  {
+   "path": "assets/illustrations/spec-deployment.svg",
+   "bytes": 5342
+  },
+  {
+   "path": "assets/illustrations/spec-eda.svg",
+   "bytes": 3079
+  },
+  {
+   "path": "assets/illustrations/spec-evaluation.svg",
+   "bytes": 2156
+  },
+  {
+   "path": "assets/illustrations/spec-feature-engineering.svg",
+   "bytes": 6060
+  },
+  {
+   "path": "assets/illustrations/spec-nlp.svg",
+   "bytes": 5173
+  },
+  {
+   "path": "assets/illustrations/spec-predictive.svg",
+   "bytes": 2581
+  },
+  {
+   "path": "assets/illustrations/spec-statistics.svg",
+   "bytes": 2949
+  },
+  {
+   "path": "assets/illustrations/spec-storytelling.svg",
+   "bytes": 2434
+  },
+  {
+   "path": "assets/illustrations/spec-supervised.svg",
+   "bytes": 3944
+  },
+  {
+   "path": "assets/illustrations/spec-unsupervised.svg",
+   "bytes": 4215
+  },
+  {
+   "path": "assets/projects/customer-churn.svg",
+   "bytes": 10408
+  },
+  {
+   "path": "assets/projects/emotion-recognition.svg",
+   "bytes": 12292
+  },
+  {
+   "path": "assets/projects/laptop-price.svg",
+   "bytes": 11389
+  },
+  {
+   "path": "assets/projects/movie-recommender.svg",
+   "bytes": 9206
+  },
+  {
+   "path": "assets/projects/plant-disease.svg",
+   "bytes": 11505
+  },
+  {
+   "path": "assets/projects/sales-dashboard.svg",
+   "bytes": 11663
+  },
+  {
+   "path": "assets/projects/templates/ai-app.svg",
+   "bytes": 19608
+  },
+  {
+   "path": "assets/projects/templates/data-viz.svg",
+   "bytes": 9011
+  },
+  {
+   "path": "assets/projects/templates/nlp.svg",
+   "bytes": 14076
+  },
+  {
+   "path": "assets/projects/templates/python.svg",
+   "bytes": 14076
+  },
+  {
+   "path": "assets/projects/templates/time-series.svg",
+   "bytes": 10832
+  },
+  {
+   "path": "assets/statistics/activity.svg",
+   "bytes": 2276
+  },
+  {
+   "path": "assets/statistics/calendar.svg",
+   "bytes": 2291
+  },
+  {
+   "path": "assets/statistics/languages.svg",
+   "bytes": 2282
+  },
+  {
+   "path": "assets/statistics/overview.svg",
+   "bytes": 2282
+  },
+  {
+   "path": "assets/statistics/snake.svg",
+   "bytes": 2289
+  },
+  {
+   "path": "assets/statistics/streak.svg",
+   "bytes": 2282
+  }
+ ]
+}
